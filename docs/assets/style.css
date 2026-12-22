@@ -1,6 +1,7 @@
 body {
-	width: 100wh;
-	height: 90vh;
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
 	color: #fff;
 	background: linear-gradient(-45deg, #EE7752, #E73C7E, #23A6D5, #23D5AB);
 	background-size: 400% 400%;
@@ -86,11 +87,13 @@ h6 {
 	  border-radius:190px;
   }
 
-  .linktree {
-	  width: 120px;
-	  height: 120px;
-	  background-image: url("https://avatars.githubusercontent.com/u/106186354?v=4");
-	  background-size: cover;
-	  background-repeat: no-repeat;
-	  background-position: 50% 50%;
-  }
+ .linktree {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    object-position: center 30%;
+    border-radius: 50%;
+    display: inline-block;
+    border: 3px solid #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.35);
+}
